@@ -1,0 +1,109 @@
+# SEBI rules for unregistered market-education content on social media, and disclaimer practice (as of Nov 2026)
+
+Method note: 15 search/fetch calls. sebi.gov.in pages were mostly not machine-readable from here, so many points rely on law-firm and press reproductions of circulars (TaxGuru reproduces circular text verbatim). Verify circular numbers on sebi.gov.in before relying on them. This is research, not legal advice.
+
+## Q1. What do the Aug 2024 regulations / Oct 2024 circular and the Jan 2025 clarification say? Updates through 2026?
+
+### Takeaway
+Since 29 Aug 2024, SEBI-regulated entities (brokers, MFs, PMS, AIFs, IAs, RAs, exchanges, depositories, and their agents) may not associate "in the nature of transaction involving money or money's worth" with any person who (i) gives advice/recommendations, directly or indirectly, without registration, or (ii) makes any claim of returns or performance, expressly or impliedly, without SEBI permission. A person "engaged solely in investor education" is carved out, but only while doing neither of those; and an educator must not use market price data of the preceding three months to name or hint at any security (including code names) or indicate future prices. The Feb 2026 circular adds registration-number display for registered entities; enforcement intensified in 2025-26.
+
+### Cited Findings
+- Regulations took effect 29 Aug 2024 ("These regulations have come into force with effect from August 29, 2024") — [Business Standard via search snippet](https://www.business-standard.com/markets/news/sebi-finfluencer-circular-live-stock-data-market-education-rules-125013000571_1.html)
+- The Aug 2024 amendments covered the Intermediaries, Stock Exchanges & Clearing Corporations, and Depositories regulations, barring such associations; the implementing circular is SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2024/143 dated 22 Oct 2024, "Association of persons regulated by the Board and their agents with certain persons" — [SEBI circular page](https://www.sebi.gov.in/legal/circulars/oct-2024/association-of-persons-regulated-by-the-board-and-their-agents-with-certain-persons_87837.html); [Khaitan & Co PDF](https://www.khaitanco.com/sites/default/files/2026-03/SEBI%20Circular%20dated%2022%20October%202024%20on%20Association%20of%20persons%20regulated%20by%20the%20Board%20and%20their%20agents%20with%20certain%20persons.pdf)
+- Oct 2024 circular required regulated entities to terminate existing contracts with such persons within three months (by ~22 Jan 2025) — [Taxmann](https://taxmann.com/post/blog/sebi-directs-regulated-persons-to-terminate-contracts-with-unregistered-advisors-or-claimants-within-3-months)
+- Associations via a "specified digital platform" were excluded, with SEBI saying separate platform guidelines would follow — [TaxGuru](https://taxguru.in/?p=935702)
+- Jan 29, 2025 clarification circular SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2025/11 — [TaxGuru (reproduces text)](https://taxguru.in/?p=947005). Key verbatim text:
+  - Prohibited activity (i): a person who "provides advice or any recommendation, directly or indirectly," without registration.
+  - Prohibited activity (ii): a person who "makes any claim, of returns or performance expressly or impliedly" ... "unless the person has been permitted by the Board to make such a claim."
+  - Education carve-out: "shall not include a person who is engaged solely in investor education" ... "provided that such a person does not, directly or indirectly, indulge in any activity" [of the two prohibited types].
+  - FAQ Q8 (three-month rule): an educator "should not be using the market price data of the preceding three months to speak/talk/display the name of any security including using any code name of the security in his/her talk/speech, video, ticker, screen share etc. indicating the future price, advice or recommendation related to security or securities."
+  - "Association" = "association in the nature of transaction involving money or money's worth", incl. referral of a client, interaction of IT systems, or similar arrangements; responsibility of regulated entity is "to the extent of their association."
+- Conflicting reporting: some outlets say "thirty days" rather than three months — [AMLegals](https://amlegals.com/sebi-warns-against-whatsapp-stock-tips-compliance-rules-for-fintechs-and-finfluencers/); [Outlook Money](https://www.outlookmoney.com/invest/are-live-trading-streams-legal-sebi-issues-new-warning-for-retail-investors); the circular text as reproduced by [TaxGuru](https://taxguru.in/?p=947005) says three months.
+- Feb 26, 2026 circular HO/(79)2026-MIRSD-PODMMC ("Ease of Doing Investment – Disclosure of registered name and registration number ... on social media platforms"): registered entities and their agents must show registered name and SEBI registration number on social-media home page and at the start of each piece of content, for content uploaded on/after 1 May 2026; agents (MF/PMS distributors) must also show the principal's details; covers YouTube, Instagram, X, LinkedIn, Telegram, WhatsApp, Reddit etc. (illustrative) — [SEBI PDF](https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1772103201432.pdf); [Mondaq](https://www.mondaq.com/india/securities/1756742/sebi-requires-disclosure-of-registered-name-and-registration-number-by-sebi-regulated-entities-and-their-agents-on-social-media-platforms); [Taxmann](https://www.taxmann.com/post/blog/sebi-mandates-registration-details-disclosure-on-social-media)
+- SEBI reported removing over 1.2 lakh misleading finfluencer posts and stepping up AI surveillance — [exchange4media](https://www.exchange4media.com/digital-news/sebi-takes-down-12-lakh-misleading-finfluencer-posts-steps-up-ai-surveillance-152481.html)
+- March 21, 2025 advisory: SEBI-registered intermediaries (incl. AIFs) publishing ads on social platforms (Google/Meta etc.) must register on those platforms with email/mobile (platform verification) — [Conventus Law](https://conventuslaw.com/report/aif-marketing-in-india-what-fund-managers-must-know/)
+- CFA Institute (Oct 2026) argues India still lacks clear guidance distinguishing education from advice and calls for stronger enforcement — [CFA Institute blog](https://blogs.cfainstitute.org/marketintegrity/2026/10/22/india-needs-stronger-finfluencer-enforcement-and-global-regulators-need-greater-cooperation/)
+
+### Inferences
+- The rules bite directly on regulated entities (which cannot pay/refer/integrate with violators), but SEBI also acts directly against unregistered persons under the IA/RA Regulations and PFUTP (see Q4). An unregistered fund project is therefore exposed both to direct enforcement and to being "un-partnerable" by brokers/platforms if it crosses the two lines.
+- For a quant project: discussing methodology, factor research, and backtests on indices or anonymised/old data is the safest zone; naming specific stocks using recent (< 3 months) prices in a way that implies future direction is the clearest violation pattern.
+- Once registered (e.g., as PMS/AIF manager or RA), the Feb 2026 display rule applies to every post.
+
+### Gaps
+- Could not confirm whether SEBI issued the separate "specified digital platform" guidelines, or the final status of the 2025-26 Common Advertisement Code (draft vs. notified; one source says it sits in Chapter IIID of the Intermediaries Regulations) — [corpseed](https://www.corpseed.com/law-update/sebi-common-advertisement-code-2026-new-advertising-rules-for-intermediaries-and-mutual-funds); [KS&K](https://ksandk.com/md/capital-markets/sebi-common-advertisement-code-2026/).
+- Gazette notification numbers/exact regulation number (believed to be Reg 16A of Intermediaries Regs, per Mondaq reference to "explanation 1 to regulation 16A") not independently verified.
+
+## Q2. RA and IA Regulations amendments (Dec 2024 / 2025): what counts as "research" or "advice", and application to unregistered creators
+
+### Takeaway
+The SEBI (Research Analysts) (Third Amendment) Regulations, 2024 (notified 16 Dec 2024) simplified the RA definition to anyone who, for consideration, is engaged in the business of providing research services (including part-time), with guidance in a 8 Jan 2025 circular and FAQs (July 2025). Charging for stock-specific analysis or recommendations, even under an "education" label, is what turns a creator into an unregistered RA/IA.
+
+### Cited Findings
+- RA (Third Amendment) Regulations, 2024 notified 16 Dec 2024; RA definition (Reg 2(1)(t)) now "a person who, for consideration, is engaged in the business of providing research services"; adds "research services" as a defined term; AI-use disclosure (Reg 19(vii)); part-time RA cap of 75 clients (Reg 13(iv)); client-level segregation from distribution (Reg 26C) — [SCC Online](https://www.scconline.com/blog/post/2024/12/19/sebi-research-analyst-third-amendment-regulations-2024/)
+- Part-time or side-business analysts are still RAs — [compliancecalendar.in](https://www.compliancecalendar.in/learn/sebi-latest-amendments-for-research-analysts)
+- SEBI guidance circular dated 8 Jan 2025; FAQs on RA regulations issued July 2025; a further amendment notified ~25 Nov 2025 — [Moneylife](https://www.moneylife.in/article/sebi-introduces-major-reforms-for-investment-advisors-and-research-analysts/75888.html); [SEBI RA FAQs (via Taxscan)](https://images.taxscan.in/feeds/2025/07/24/2068522-faqsonresearchanalystwatermark.pdf); [Business Today](https://www.businesstoday.in/markets/stocks/story/sebi-enhances-research-analyst-regulations-releases-faqs-for-clarity-486103-2025-07-24)
+- Communications not treated as "research reports" include comments on general trends in the securities market, and statistical summaries / broad-based indices — [TaxGuru RA FAQs](https://taxguru.in/sebi/sebi-faqs-related-regulatory-provisions-research-analysts.html); [Lakshmikumaran & Sridharan](https://lakshmisri.com/insights/articles/key-clarifications-under-the-sebi-issued-faqs-2025)
+- SEBI has held that "education" courses delivering buy/sell calls constitute unregistered investment advisory, despite a site disclaimer that the provider was not SEBI-registered and content was educational — [Sansa Legal](https://www.sansalegal.com/post/sebi-rules-education-courses-providing-buy-sell-calls-constitute-unregistered-investment-advisory-ac)
+
+### Inferences
+- Free, non-stock-specific methodology content (factor definitions, backtest mechanics, market-wide statistics, index-level analysis) sits closest to the "general trends / statistical summaries" exclusions. Paid subscriptions, Telegram/WhatsApp groups, or stock lists from the strategy are the risk zone.
+- "Consideration" can be indirect (course fees, paid communities, referral income from brokers).
+
+### Gaps
+- Did not obtain verbatim Gazette text of "research services" / "research report" definitions or the IA Regulations Dec 2024 amendment text; the IA definition of "investment advice" (advice relating to investing in, purchasing, selling or otherwise dealing in securities, for consideration) is from background knowledge, not a source fetched here.
+
+## Q3. Claiming returns/performance, backtests, and soliciting interest for a future PMS/AIF
+
+### Takeaway
+Unregistered persons may not make any claim of returns or performance "expressly or impliedly" (Jan 2025 circular). Even registered PMSs were warned in June 2025 about "superlative or unverified" claims, and the draft Common Advertisement Code would treat any promotional social post as an advertisement and bar past-performance references on social media unless SEBI permits. No source directly addresses pre-registration "soft marketing" of a PMS/AIF.
+
+### Cited Findings
+- Return/performance claims (explicit or implicit) without SEBI permission are a prohibited activity — [TaxGuru, Jan 2025 circular](https://taxguru.in/?p=947005)
+- Law-firm summary: "promotional claims about performance or guaranteed returns are off-limits for unregistered individuals" — [Legal500/Mondaq](https://www.legal500.com/intelligence/india/corporate-commercial-law/sebi%27s-crackdown-on-finfluencers-regulations-and-enforcement)
+- June 10, 2025: SEBI letter to APMI flagged "superlative or unverified" performance claims by registered portfolio managers on websites and public media, citing the PMS Master Circular Code of Advertisement — [5paisa](https://www.5paisa.com/news/sebi-cracks-down-on-exaggerated-portfolio-management-service-advertisements); [storyboard18](https://www.storyboard18.com/advertising/sebi-cracks-down-on-misleading-portfolio-manager-ads-flags-exaggerated-claims-70706.htm)
+- Draft Common Advertisement Code: bans guaranteed-return claims, misleading performance references, testimonials; performance claims need period, data source and risk disclosures; any social post that "expressly or in an implied manner" promotes a regulated entity is an advertisement; past-performance references in social content barred unless permitted — [studycafe](https://studycafe.in/sebi-proposes-common-advertisement-code-for-brokers-mutual-funds-advisers-and-other-regulated-entities-425048.html); [Policy Edge](https://www.policyedge.in/p/sebi-moves-to-curb-misleading-investment-advertisements-and-online-manipulation)
+- SEBI has not defined "advertisement" for AIFs; pre-registration soft marketing is flagged as an open question — [Conventus Law](https://conventuslaw.com/report/aif-marketing-in-india-what-fund-managers-must-know/)
+- In the Avadhut Sathe and Asmita Patel orders, showcasing profitable trades while hiding losses and exaggerated profit promises were central findings — [Legal500](https://www.legal500.com/intelligence/india/corporate-commercial-law/sebi%27s-crackdown-on-finfluencers-regulations-and-enforcement); [Business Standard](https://www.business-standard.com/markets/news/sebi-impounds-rs-53-crore-illegal-gains-from-asmita-patel-five-others-125020701263_1.html)
+
+### Inferences
+- Publishing a backtest equity curve labelled as "our strategy returns X% CAGR" is plausibly an implied performance claim. Lower-risk framing: methodology research on public factors/indices, explicit "hypothetical, not a track record, not an offer" labelling, no live P&L screenshots, no CAGR headline numbers tied to a product.
+- "Join waitlist for our upcoming fund" posts while unregistered are high-risk: AIFs are private-placement only and PMS ads are regulated; this needs a lawyer's view before any post.
+
+### Gaps
+- No primary SEBI text found on backtest/hypothetical performance specifically, nor on pre-registration marketing for PMS/AIF.
+
+## Q4. Notable enforcement orders against finfluencers
+
+### Takeaway
+SEBI's pattern: "education" label plus stock-specific calls, live trades with entry/SL/target, paid groups, and cherry-picked profit claims leads to market bans and impounding of fees. Key cases: Baap of Chart (Oct 2023 / Dec 2024 / recovery Dec 2025), P R Sundar (settlement May 2023), Asmita Patel (interim Feb 2025), Avadhut Sathe (interim Dec 2025, SAT Jan 2026), pump-and-dump interim order (May 2026).
+
+### Cited Findings
+- **Baap of Chart (Mohammad Nasiruddin Ansari)**: 25 Oct 2023 order barred him and ordered ~Rs 17.2 crore disgorgement for unregistered advisory via courses/social media; Dec 2024 final order restrained 7 entities up to one year; Dec 2025 SEBI started recovery of Rs 18.14 crore from Ansari, Rahul Rao Padamati, Golden Syndicate Ventures — [Inc42](https://inc42.com/buzz/sebi-cracks-down-on-finfluencer-baap-of-chart-orders-inr-17-cr-disgorgement); [The Week Dec 2024](https://www.theweek.in/news/biz-tech/2024/12/03/why-sebi-ordered-finfluencer-baap-of-charts-to-refund-rs-17-crore-collected-from-investors.html); [The Week Dec 2025](https://www.theweek.in/wire-updates/business/2025/12/16/dcm119-biz-sebi-baap-of-chart.html)
+- **P R Sundar / Mansun Consultancy**: May 2023 settlement for providing advisory services without registration; Rs 46.8 lakh settlement (Rs 15.6 lakh each, 3 applicants) plus ~Rs 6.07 crore disgorgement; (press reports also mention a one-year market bar) — [SEBI settlement order PDF](https://www.sebi.gov.in/sebi_data/attachdocs/may-2023/1685095933750.pdf); [Business Standard](https://business-standard.com/markets/news/mansun-consultancy-its-promoters-settle-case-with-markets-regulator-sebi-123052601076_1.html). Note: this was 2023, not 2025.
+- **Asmita Patel Global School of Trading**: interim order 6 Feb 2025 (WTM Kamlesh Varshney), 6 noticees barred, ~Rs 53.67 crore impounded, show-cause on Rs 104.62 crore; courses (LMIT, MPAT, Options Multiplier) marketed as education were found to be unregistered IA/RA services; exaggerated profit promises; her actual trading profit was ~Rs 12.3 lakh (2019-Jan 2024) versus claims; followed 42 complaints — [Business Standard](https://www.business-standard.com/markets/news/sebi-impounds-rs-53-crore-illegal-gains-from-asmita-patel-five-others-125020701263_1.html); [YourStory](https://yourstory.com/2025/02/sebi-bans-fininfluencer-asmita-patel-5-others-from-mkt-impound-illegal-gains-of-over-rs-53-cr); [Value Research](https://www.valueresearchonline.com/stories/223082/sebi-crackdown-asmita-patel-trading-school/)
+- **Avadhut Sathe Trading Academy (ASTA)**: interim order 4 Dec 2025 barred Avadhut Sathe, ASTA (and director Gouri Sathe), impounding Rs 546.16 crore; conduct: live Bank Nifty futures trade with entry/stop-loss/target during "education", private WhatsApp counselling batches, "high-probability strategies" marketing, profit screenshots while hiding losses, fees up to Rs 6.75 lakh, continued after a 2024 warning — [Legal500](https://www.legal500.com/intelligence/india/corporate-commercial-law/sebi%27s-crackdown-on-finfluencers-regulations-and-enforcement). SAT (22 Jan 2026) cut the deposit to Rs 100 crore while leaving the interim order otherwise in place; Supreme Court (16 Mar 2026) allowed Rs 2.25 crore/month withdrawals for operating expenses — [LiveLaw](https://www.livelawbiz.com/securities-law/sat/sat-upholds-sebi-order-against-avadhut-sathe-academy-cuts-deposit-to-100-crore-520554); [LiveLaw SC](https://www.livelawbiz.com/amp/top-stories/supreme-court-allows-avadhut-sathe-trading-academy-to-withdraw-225-crore-monthly-declines-to-interfere-with-sat-order-526529)
+- **May 22, 2026 interim order**: SEBI banned several unregistered finfluencers over a social-media pump-and-dump scheme, froze accounts; one report cites Rs 20.25 crore unlawful gains — [newkerala](https://www.newkerala.com/news/a/sebi-targets-finfluencer-misconduct-protect-retail-investors-freezes-832.htm); [multibagg](https://www.multibagg.ai/market-pulse/articles/sebi-finfluencer-ban-market-scam-cmpl4k7vs4cm3r20jy11jlcah)
+
+### Inferences
+- Common triggers: monetisation (fees/paid groups) + specific securities/live trades + profit claims. A free, non-stock-specific, no-performance-claim quant research account shares none of these.
+
+### Gaps
+- No SEBI final order located for ASTA after March 2026; no names verified for the May 2026 pump-and-dump order. Ravindra Bharti Education Institute (2023-24) not researched.
+
+## Q5. Disclaimer examples used by Indian education accounts and registered entities
+
+### Takeaway
+Typical education-only footers say the account is not SEBI-registered, content is for educational purposes only, not investment advice/recommendation, and viewers should consult a SEBI-registered adviser. SEBI and law firms are clear that disclaimers do not immunise conduct that is in substance advice or a performance claim. Registered entities must now (from 1 May 2026) lead with registered name plus registration number.
+
+### Cited Findings
+- Example wording (paraphrased from public pages): "only an Educational Platform and ... not registered under any of the SEBI Regulations"; "not registered with SEBI (Securities and Exchange Board of India)" — [sites.google.com/greedswealth](https://sites.google.com/view/greedswealth/disclaimer); [niveshgyaan blog](https://niveshgyaan.blogspot.com/2022/01)
+- SEBI found unregistered advisory despite a prominent site disclaimer that the provider was not SEBI-registered and content was educational — [Sansa Legal](https://www.sansalegal.com/post/sebi-rules-education-courses-providing-buy-sell-calls-constitute-unregistered-investment-advisory-ac)
+- Commentary that disclaimers do not grant legal immunity under SEBI rules — [taxationconsultancy.in](https://taxationconsultancy.in/?p=779)
+- Registered entities: registered name + registration number on profile home page and at the start of each post/video (or a link listing all registrations if multiple) — [Mondaq](https://www.mondaq.com/india/securities/1756742/sebi-requires-disclosure-of-registered-name-and-registration-number-by-sebi-regulated-entities-and-their-agents-on-social-media-platforms)
+- Draft ad code: performance claims require period, data source and risk disclosure — [studycafe](https://studycafe.in/sebi-proposes-common-advertisement-code-for-brokers-mutual-funds-advisers-and-other-regulated-entities-425048.html)
+
+### Inferences
+- Suggested footer elements for an unregistered quant project (drafted from the rule text, not copied from any source): "Not registered with SEBI in any capacity. Educational and research content only; not investment advice or a recommendation to buy/sell any security. Any backtest shown is hypothetical, uses historical data, and is not a track record or an offer of any product. No fund, PMS or AIF is offered. Consult a SEBI-registered investment adviser." Plus a practice of only showing index-level or > 3-month-old data and no named securities with forward-looking language.
+
+### Gaps
+- Did not retrieve verbatim disclaimers from well-known compliant education brands (e.g., Zerodha Varsity, large finance YouTubers) or standard PMS/RA disclaimer templates; one more targeted fetch would close this.

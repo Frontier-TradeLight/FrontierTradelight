@@ -49,6 +49,18 @@ def get_overview():
             }
             for idx, row in events_df.head(10).iterrows()
         ],
+        # Every capital event, oldest first, with the NAV it transacted at - the
+        # NAV chart plots these as entry points and builds AUM-after-flows from them.
+        "capital_events": [
+            {
+                "date": row["Date"],
+                "type": row["Type"],
+                "amount": float(row["Amount"]),
+                "nav": float(row["NAV"]),
+                "units": float(row["Units"]),
+            }
+            for _, row in events_df.sort_values("Date", kind="stable").iterrows()
+        ] if not events_df.empty else [],
         "investors": fm.investor_summary(),
     }
 

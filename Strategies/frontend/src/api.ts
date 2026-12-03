@@ -303,6 +303,15 @@ export interface FundCapitalEvent {
   units: number
 }
 
+/** One row of capital_events.csv, as the NAV chart needs it (no investor id). */
+export interface FundCapitalFlow {
+  date: string
+  type: 'DEPOSIT' | 'WITHDRAWAL'
+  amount: number
+  nav: number
+  units: number
+}
+
 export interface FundInvestorRow {
   investor_id: string
   name: string
@@ -320,6 +329,7 @@ export interface FundOverview {
   investor_count: number
   nav_history: FundNavPoint[]
   recent_capital_events: FundCapitalEvent[]
+  capital_events: FundCapitalFlow[]
   investors: FundInvestorRow[]
 }
 
